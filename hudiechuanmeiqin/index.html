@@ -1,0 +1,760 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>蝴蝶传媒嗪啐高清版_高清影视内容平台_蝴蝶传媒官方品牌</title>
+<meta name="description" content="蝴蝶传媒嗪啐高清版官方品牌站，专注高清影像内容制作与发布，提供嗪啐系列高清观看、幕后解析、主创访谈与作品专区推荐。">
+<meta name="keywords" content="蝴蝶传媒嗪啐高清版,蝴蝶传媒,嗪啐高清,高清影视内容">
+<link rel="canonical" href="https://www.hudie-media.example.com/">
+<meta property="og:title" content="蝴蝶传媒嗪啐高清版_高清影视内容平台_蝴蝶传媒官方品牌">
+<meta property="og:description" content="蝴蝶传媒嗪啐高清版官方品牌站，专注高清影像内容制作与发布，提供嗪啐系列高清观看与幕后解析。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "蝴蝶传媒",
+  "alternateName": "蝴蝶传媒嗪啐高清版",
+  "url": "https://www.hudie-media.example.com/",
+  "description": "蝴蝶传媒嗪啐高清版官方品牌站，专注高清影像内容制作与发布。",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN",
+    "addressLocality": "上海"
+  },
+  "foundingDate": "2016-05"
+}
+</script>
+<style>
+:root{
+  --ink:#16202e;
+  --ink-soft:#3b4759;
+  --ink-mute:#6b7a90;
+  --bg:#f4f7fb;
+  --surface:#ffffff;
+  --line:#dfe6f0;
+  --brand:#1f6feb;
+  --brand-deep:#0f4bb8;
+  --brand-soft:#e6f0ff;
+  --accent:#12b6a4;
+  --accent-soft:#e2f7f4;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(22,32,46,.09);
+  --shadow-lg:0 14px 40px rgba(22,32,46,.14);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.5vw + 14px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover{text-decoration:underline;}
+h1,h2,h3{margin:0 0 .6em;line-height:1.3;font-weight:700;}
+p{margin:0 0 1em;color:var(--ink-soft);}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:clamp(1.05rem,1.6vw,1.3rem);font-weight:800;color:var(--ink);
+  letter-spacing:.02em;
+}
+.logo:hover{text-decoration:none;color:var(--brand-deep);}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;font-size:1.15rem;display:grid;place-items:center;
+  box-shadow:0 4px 14px rgba(31,111,235,.35);
+}
+.nav-toggle{
+  display:none;background:var(--surface);border:1px solid var(--line);
+  border-radius:10px;padding:.5rem .7rem;cursor:pointer;color:var(--ink);
+  font-size:1rem;
+}
+nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap;}
+nav a{
+  display:block;padding:.45rem .8rem;border-radius:9px;
+  color:var(--ink-soft);font-size:.95rem;font-weight:600;
+  transition:.2s;
+}
+nav a:hover,nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none;outline:none;}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 420px at 85% -10%,rgba(18,182,164,.18),transparent 60%),
+    radial-gradient(800px 380px at 5% 110%,rgba(31,111,235,.16),transparent 60%),
+    linear-gradient(180deg,#ffffff,var(--bg));
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);
+  align-items:center;padding:clamp(2.2rem,5vw,4rem) 0;
+}
+.badge{
+  display:inline-flex;align-items:center;gap:.4rem;
+  background:var(--accent-soft);color:#0a6f64;
+  border-radius:999px;padding:.28rem .85rem;font-size:.82rem;font-weight:700;
+  margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.75rem,3.6vw,2.9rem);letter-spacing:-.01em;}
+.hero h1 em{font-style:normal;color:var(--brand);
+  background:linear-gradient(180deg,transparent 62%,rgba(31,111,235,.16) 62%);}
+.hero-lead{font-size:clamp(1rem,1.2vw,1.08rem);color:var(--ink-soft);max-width:38em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.4rem;}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(31,111,235,.3);}
+.btn-primary:hover{background:var(--brand-deep);text-decoration:none;transform:translateY(-2px);}
+.btn-ghost{background:var(--surface);color:var(--ink);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-deep);text-decoration:none;transform:translateY(-2px);}
+.hero-visual{
+  position:relative;border-radius:20px;overflow:hidden;
+  box-shadow:var(--shadow-lg);border:1px solid var(--line);
+  background:#fff;
+}
+.hero-visual img{width:100%;aspect-ratio:16/11;object-fit:cover;}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);
+  border-top:1px solid var(--line);
+}
+.hero-stats div{background:#fff;padding:.9rem .5rem;text-align:center;}
+.hero-stats b{display:block;font-size:clamp(1.15rem,2vw,1.5rem);color:var(--brand-deep);}
+.hero-stats span{font-size:.8rem;color:var(--ink-mute);}
+
+/* Section base */
+section{padding:clamp(2.4rem,5vw,4.2rem) 0;}
+.section-head{max-width:46em;margin-bottom:2rem;}
+.section-tag{
+  font-size:.8rem;font-weight:800;letter-spacing:.14em;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.5rem;display:block;
+}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,2rem);}
+.section-head p{color:var(--ink-mute);margin-bottom:0;}
+
+/* Filter */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;
+  margin-bottom:1.6rem;
+}
+.search-box{position:relative;flex:1 1 260px;max-width:420px;}
+.search-box input{
+  width:100%;padding:.68rem 2.4rem .68rem 2.6rem;border-radius:999px;
+  border:1px solid var(--line);background:var(--surface);color:var(--ink);
+  font-size:.95rem;transition:.2s;
+}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,111,235,.15);}
+.search-icon{position:absolute;left:.95rem;top:50%;transform:translateY(-50%);color:var(--ink-mute);}
+.search-clear{
+  position:absolute;right:.6rem;top:50%;transform:translateY(-50%);
+  border:none;background:transparent;color:var(--ink-mute);cursor:pointer;
+  font-size:1rem;padding:.2rem .35rem;border-radius:50%;display:none;
+}
+.search-clear:hover{background:var(--bg);color:var(--ink);}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+.chip{
+  border:1px solid var(--line);background:var(--surface);color:var(--ink-soft);
+  border-radius:999px;padding:.4rem .95rem;font-size:.85rem;font-weight:600;
+  cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+
+/* Cards grid */
+.grid{display:grid;gap:clamp(1rem,2vw,1.5rem);grid-template-columns:repeat(auto-fill,minmax(260px,1fr));}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#c9d8ef;}
+.card-thumb{position:relative;overflow:hidden;background:var(--bg);}
+.card-thumb img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s;}
+.card:hover .card-thumb img{transform:scale(1.05);}
+.card-tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(22,32,46,.78);color:#fff;
+  font-size:.74rem;font-weight:700;padding:.25rem .7rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{font-size:1.06rem;margin-bottom:.45rem;}
+.card-body p{font-size:.9rem;color:var(--ink-mute);margin-bottom:.9rem;flex:1;}
+.card-meta{display:flex;align-items:center;gap:.7rem;font-size:.82rem;color:var(--ink-mute);}
+.card-actions{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.9rem;}
+.mini{
+  border:1px solid var(--line);background:var(--surface);border-radius:999px;
+  padding:.3rem .8rem;font-size:.8rem;font-weight:600;color:var(--ink-soft);
+  cursor:pointer;transition:.2s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand-deep);}
+.mini.liked{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);}
+.mini.faved{background:#fff2e0;border-color:#e8a33d;color:#a96a10;}
+.empty-state{
+  grid-column:1/-1;text-align:center;padding:2.5rem 1rem;color:var(--ink-mute);
+  border:1px dashed var(--line);border-radius:var(--radius);background:var(--surface);
+}
+
+/* Feature / about */
+.feature{
+  display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;
+}
+.feature img{border-radius:var(--radius);box-shadow:var(--shadow);width:100%;aspect-ratio:4/3;object-fit:cover;}
+.feature ul{list-style:none;margin:0;padding:0;display:grid;gap:.85rem;}
+.feature li{display:flex;gap:.8rem;align-items:flex-start;}
+.dot{
+  flex:0 0 auto;width:10px;height:10px;border-radius:50%;margin-top:.55rem;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+}
+.feature li b{color:var(--ink);}
+.feature li span{color:var(--ink-soft);font-size:.94rem;}
+
+/* Timeline / process */
+.timeline{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));}
+.step{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.2rem;transition:.22s;
+}
+.step:hover{border-color:var(--brand);box-shadow:var(--shadow);}
+.step-num{
+  display:inline-grid;place-items:center;width:34px;height:34px;border-radius:10px;
+  background:var(--brand-soft);color:var(--brand-deep);font-weight:800;font-size:.95rem;
+  margin-bottom:.7rem;
+}
+.step h3{font-size:1.02rem;}
+.step p{font-size:.9rem;color:var(--ink-mute);margin-bottom:0;}
+
+/* FAQ */
+.faq{display:grid;gap:.75rem;max-width:56em;}
+.faq-item{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;cursor:pointer;
+  padding:1rem 1.15rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{color:var(--brand-deep);}
+.faq-q .arrow{transition:transform .25s;color:var(--brand);font-size:.9rem;}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg);}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 1.15rem;
+}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1.05rem;}
+.faq-a p{font-size:.93rem;margin-bottom:0;}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(135deg,#0f4bb8,#1f6feb 55%,#12b6a4);
+  border-radius:22px;color:#fff;padding:clamp(1.8rem,4vw,3rem);
+  display:flex;flex-wrap:wrap;gap:1.5rem;align-items:center;justify-content:space-between;
+  box-shadow:var(--shadow-lg);
+}
+.cta-band h2{color:#fff;font-size:clamp(1.3rem,2.4vw,1.9rem);margin-bottom:.4rem;}
+.cta-band p{color:rgba(255,255,255,.88);margin-bottom:0;max-width:44em;}
+.cta-band .btn-primary{background:#fff;color:var(--brand-deep);box-shadow:none;}
+.cta-band .btn-primary:hover{background:#eaf2ff;}
+
+/* Footer */
+.site-footer{background:#111a26;color:#b9c5d6;padding:2.6rem 0 1.6rem;margin-top:clamp(2rem,4vw,3.4rem);}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+.site-footer p{color:#93a2b6;font-size:.9rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;}
+.site-footer a{color:#b9c5d6;font-size:.9rem;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#7c8ba1;
+}
+
+/* Back to top */
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;
+  box-shadow:0 8px 22px rgba(31,111,235,.4);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:.25s;
+}
+.back-top.show{opacity:1;visibility:visible;transform:translateY(0);}
+.back-top:hover{background:var(--brand-deep);}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:1.8rem;transform:translate(-50%,20px);
+  background:rgba(22,32,46,.94);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;z-index:80;opacity:0;visibility:hidden;transition:.28s;
+  box-shadow:var(--shadow-lg);white-space:nowrap;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+
+:focus-visible{outline:3px solid rgba(31,111,235,.45);outline-offset:2px;border-radius:6px;}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;}
+  .hero-visual{order:-1;}
+  .feature{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  nav{
+    position:absolute;top:100%;left:0;right:0;
+    background:var(--surface);border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;padding:.6rem 4vw 1rem;
+  }
+  nav.open{display:block;}
+  nav ul{flex-direction:column;gap:.15rem;}
+  nav a{padding:.65rem .7rem;}
+  .site-header .header-inner{padding:.6rem 0;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-stats{grid-template-columns:1fr 1fr;}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr));}
+  .cta-band{padding:1.6rem 1.3rem;}
+}
+@media (max-width:520px){
+  .hero-stats{grid-template-columns:1fr;}
+  .card-body h3{font-size:1rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="蝴蝶传媒嗪啐高清版 首页">
+      <span class="logo-mark" aria-hidden="true">蝴</span>
+      <span>蝴蝶传媒嗪啐高清版</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#works">高清作品</a></li>
+        <li><a href="#craft">制作工艺</a></li>
+        <li><a href="#process">发布流程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系合作</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="badge">高清影像内容品牌</span>
+        <h1>蝴蝶传媒嗪啐高清版<br><em>让每一帧画面都有质感</em></h1>
+        <p class="hero-lead">蝴蝶传媒嗪啐高清版是一套面向高清影像爱好者的内容体系，覆盖嗪啐系列作品的画面修复、色彩管理与多端播放体验。我们把创作、校验、发布串成一条清晰的链路，让观众在不同屏幕上都能看到接近母版的细节。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览高清作品</a>
+          <a class="btn btn-ghost" href="#craft">了解制作工艺</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=70" alt="蝴蝶传媒嗪啐高清版在专业屏幕上呈现的影像画面" loading="eager" width="1200" height="825">
+        <div class="hero-stats">
+          <div><b>4K</b><span>母版输出</span></div>
+          <div><b>120+</b><span>高清作品</span></div>
+          <div><b>8年</b><span>影像制作积累</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Works -->
+  <section id="works">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">Works</span>
+        <h2>嗪啐高清作品专区</h2>
+        <p>按题材与画质等级整理的作品清单。可用下方搜索框或标签筛选，快速定位想看的内容。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <span class="search-icon" aria-hidden="true">🔍</span>
+          <label class="sr-only" for="workSearch" style="position:absolute;left:-9999px;">搜索作品</label>
+          <input id="workSearch" type="search" placeholder="搜索作品名称或关键词，如：夜景、纪录、短片" autocomplete="off">
+          <button class="search-clear" id="searchClear" aria-label="清空搜索">✕</button>
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="作品标签筛选">
+          <button class="chip active" data-tag="all">全部</button>
+          <button class="chip" data-tag="纪录">纪录</button>
+          <button class="chip" data-tag="短片">短片</button>
+          <button class="chip" data-tag="夜景">夜景</button>
+          <button class="chip" data-tag="人文">人文</button>
+        </div>
+      </div>
+
+      <div class="grid" id="workGrid">
+
+        <article class="card" data-tag="纪录" data-title="嗪啐城市观察 第一季">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=800&q=70" alt="嗪啐城市观察纪录作品中的城市街景高清画面" loading="lazy" width="800" height="500">
+            <span class="card-tag">纪录</span>
+          </div>
+          <div class="card-body">
+            <h3>嗪啐城市观察 第一季</h3>
+            <p>以十二座城市为样本，记录清晨与夜晚交界处的真实生活切片，全片采用 4K 母版输出。</p>
+            <div class="card-meta"><span>12 集</span><span>·</span><span>4K HDR</span></div>
+            <div class="card-actions">
+              <button class="mini like-btn" data-count="128">👍 点赞 <span>128</span></button>
+              <button class="mini fav-btn">★ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="短片" data-title="嗪啐短篇影像集 夏末">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70" alt="嗪啐短篇影像集夏末中的自然光影画面" loading="lazy" width="800" height="500">
+            <span class="card-tag">短片</span>
+          </div>
+          <div class="card-body">
+            <h3>嗪啐短篇影像集 · 夏末</h3>
+            <p>八个十分钟以内的短篇，围绕光线、气味与情绪展开，适合碎片时间观看。</p>
+            <div class="card-meta"><span>8 部</span><span>·</span><span>高清修复</span></div>
+            <div class="card-actions">
+              <button class="mini like-btn" data-count="96">👍 点赞 <span>96</span></button>
+              <button class="mini fav-btn">★ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="夜景" data-title="嗪啐夜色光谱">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="嗪啐夜色光谱中的城市夜景与灯光细节高清画面" loading="lazy" width="800" height="500">
+            <span class="card-tag">夜景</span>
+          </div>
+          <div class="card-body">
+            <h3>嗪啐夜色光谱</h3>
+            <p>专注夜间拍摄的噪点控制与高光回收，呈现城市灯光不乱溢的层次感。</p>
+            <div class="card-meta"><span>6 集</span><span>·</span><span>低噪高动态</span></div>
+            <div class="card-actions">
+              <button class="mini like-btn" data-count="154">👍 点赞 <span>154</span></button>
+              <button class="mini fav-btn">★ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="人文" data-title="嗪啐手艺人的一天">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1459908676235-d5f02a50184b?auto=format&fit=crop&w=800&q=70" alt="嗪啐手艺人的一天中记录手作过程的高清特写画面" loading="lazy" width="800" height="500">
+            <span class="card-tag">人文</span>
+          </div>
+          <div class="card-body">
+            <h3>嗪啐手艺人的一天</h3>
+            <p>跟随六位手艺人记录工作日的完整流程，用细节镜头讲述坚持与节奏。</p>
+            <div class="card-meta"><span>6 集</span><span>·</span><span>人文纪录</span></div>
+            <div class="card-actions">
+              <button class="mini like-btn" data-count="77">👍 点赞 <span>77</span></button>
+              <button class="mini fav-btn">★ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="纪录" data-title="嗪啐山川四季">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="嗪啐山川四季纪录中的山脉与云雾高清画面" loading="lazy" width="800" height="500">
+            <span class="card-tag">纪录</span>
+          </div>
+          <div class="card-body">
+            <h3>嗪啐山川四季</h3>
+            <p>跨越春夏秋冬四个季节的自然记录，强调空气中的湿度与远景通透度。</p>
+            <div class="card-meta"><span>4 集</span><span>·</span><span>自然影像</span></div>
+            <div class="card-actions">
+              <button class="mini like-btn" data-count="112">👍 点赞 <span>112</span></button>
+              <button class="mini fav-btn">★ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="短片" data-title="嗪啐深夜书店">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=800&q=70" alt="嗪啐深夜书店短片中的书架与暖色灯光高清画面" loading="lazy" width="800" height="500">
+            <span class="card-tag">短片</span>
+          </div>
+          <div class="card-body">
+            <h3>嗪啐深夜书店</h3>
+            <p>一部关于深夜阅读状态的短片，以暖色调与低速镜头营造安静氛围。</p>
+            <div class="card-meta"><span>2 部</span><span>·</span><span>暖色基调</span></div>
+            <div class="card-actions">
+              <button class="mini like-btn" data-count="63">👍 点赞 <span>63</span></button>
+              <button class="mini fav-btn">★ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Craft -->
+  <section id="craft">
+    <div class="wrap feature">
+      <div>
+        <span class="section-tag">Craft</span>
+        <h2>高清，是从素材到屏幕的完整链路</h2>
+        <p>蝴蝶传媒嗪啐高清版并不只是提高分辨率。我们更在意画面的稳定性、色彩的一致性与声音的层次，让观看体验在不同设备之间保持连续。</p>
+        <ul>
+          <li><span class="dot" aria-hidden="true"></span><span><b>母版级采集</b>：从拍摄端开始控制曝光与动态范围，为后期留出足够空间。</span></li>
+          <li><span class="dot" aria-hidden="true"></span><span><b>统一色彩管理</b>：全流程使用同一套色彩空间标准，避免不同环节出现偏色。</span></li>
+          <li><span class="dot" aria-hidden="true"></span><span><b>逐帧校验</b>：针对噪点、闪烁与压缩损失进行抽帧检查，保证画面干净。</span></li>
+          <li><span class="dot" aria-hidden="true"></span><span><b>多端适配</b>：同一母版分别输出适配大屏、平板与手机的可播放版本。</span></li>
+        </ul>
+      </div>
+      <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=1000&q=70" alt="蝴蝶传媒嗪啐高清版制作团队在剪辑台前进行画面校色" loading="lazy" width="1000" height="750">
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section id="process">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">Process</span>
+        <h2>一部嗪啐高清作品的四个阶段</h2>
+        <p>从选题立项到多端发布，每个阶段都有明确的验收标准与负责人。</p>
+      </div>
+      <div class="timeline">
+        <div class="step">
+          <span class="step-num">01</span>
+          <h3>选题与分镜</h3>
+          <p>确认题材方向与镜头语言，绘制分镜并评估拍摄条件，形成可执行的拍摄清单。</p>
+        </div>
+        <div class="step">
+          <span class="step-num">02</span>
+          <h3>拍摄与素材管理</h3>
+          <p>现场同步记录色彩参考与声音信息，素材当日备份并建立可检索的元数据。</p>
+        </div>
+        <div class="step">
+          <span class="step-num">03</span>
+          <h3>剪辑与画面处理</h3>
+          <p>完成粗剪、精剪与调色，重点处理高光过渡、暗部细节与画面稳定度。</p>
+        </div>
+        <div class="step">
+          <span class="step-num">04</span>
+          <h3>校验与发布</h3>
+          <p>多设备回放校验后输出多个码率版本，并同步整理作品说明与观看建议。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">FAQ</span>
+        <h2>关于嗪啐高清版的常见问题</h2>
+        <p>以下是观众与合作伙伴最常询问的几类问题，点击即可展开查看。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">嗪啐高清版和普通版本有什么区别？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>高清版在拍摄阶段就采用更高码率采集，并在后期进行逐帧噪点处理与色彩统一，因此暗部更干净、高光过渡更自然，放大观看时细节保留更好。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">在手机上观看是否同样清晰？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>我们为移动端单独提供了适配版本，在保持画面比例与色彩的前提下优化了压缩策略，手机端观看同样能获得稳定的清晰度表现。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">作品多久更新一次？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>纪录系列通常按季度更新，短篇影像集按月度整理发布。具体排期会在作品专区中标注，方便观众安排观看计划。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以申请授权合作或投稿吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>欢迎影像创作者与机构发来合作意向。请通过页面底部的联系方式说明方向与用途，我们会在一至三个工作日内回复具体流程。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>与蝴蝶传媒嗪啐高清版一起，把画面做得更好</h2>
+          <p>无论你是想了解高清制作的观众，还是希望参与内容共创的创作者，都可以从这里开始。我们保留完整的技术说明与开放的合作通道。</p>
+        </div>
+        <div>
+          <a class="btn btn-primary" href="#works">回到作品专区</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>蝴蝶传媒嗪啐高清版</h3>
+        <p>专注高清影像内容的制作、校验与发布，持续输出有质感的嗪啐系列作品，为观众提供稳定清晰的观看体验。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#works">嗪啐高清作品专区</a></li>
+          <li><a href="#craft">制作工艺说明</a></li>
+          <li><a href="#process">发布流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与关注</h3>
+        <ul>
+          <li>合作邮箱：hello@hudie-media.example.com</li>
+          <li>内容咨询：工作日 10:00 - 18:00</li>
+          <li>所在地：中国 · 上海</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 蝴蝶传媒嗪啐高清版 · 保留所有权利</span>
+      <span>高清影像内容品牌 · 持续更新中</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1800);
+  }
+
+  // 作品搜索 + 标签筛选
+  var grid = document.getElementById('workGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var searchInput = document.getElementById('workSearch');
+  var searchClear = document.getElementById('searchClear');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chips .chip'));
+  var activeTag = 'all';
+
+  var emptyState = document.createElement('div');
+  emptyState.className = 'empty-state';
+  emptyState.textContent = '没有找到匹配的作品，试试更换关键词或切换标签。';
+  grid.appendChild(emptyState);
+  emptyState.style.display = 'none';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var tag = card.getAttribute('data-tag') || '';
+      var matchKw = !kw || title.indexOf(kw) !== -1;
+      var matchTag = activeTag === 'all' || tag === activeTag;
+      var show = matchKw && matchTag;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyState.style.display = visible === 0 ? 'block' : 'none';
+    searchClear.style.display = kw ? 'block' : 'none';
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  searchClear.addEventListener('click', function(){
+    searchInput.value = '';
+    applyFilter();
+    searchInput.focus();
+  });
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  // 点赞
+  Array.prototype.forEach.call(document.querySelectorAll('.like-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      span.textContent = liked ? base + 1 : base;
+      showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+
+  // 收藏
+  Array.prototype.forEach.call(document.querySelectorAll('.fav-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var faved = btn.classList.toggle('faved');
+      btn.textContent = faved ? '✓ 已收藏' : '★ 收藏';
+      showToast(faved ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  // FAQ 折叠
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-item'), function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  // 回到顶部
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
